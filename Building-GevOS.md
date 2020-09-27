@@ -17,6 +17,8 @@ To build and run GevOS you need to install:
 * clang (optional for personal use. recommended if you want to contribute)
 * colorama (python module, can be installed through pip with `pip install colorama`)
 
+These should be available in your Distros package repository. 
+
 ***
 
 1. Clone GevOS
