@@ -26,7 +26,12 @@ These should be available in your Distros package repository.
 git Clone https://github.com/KamalDevelopers/GevOS.git
 ```
 
-2. build and run
+2. Navigate into the GevOS directory
+```
+cd GevOS
+```
+
+3. build and run
 ```
 python setup.py
 ```
