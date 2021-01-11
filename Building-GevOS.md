@@ -14,8 +14,7 @@ To build and run GevOS you need to install:
 * python
 * mtools
 * xorriso (libisoburn)
-* clang (optional for personal use. recommended if you want to contribute)
-* colorama (python module, can be installed through pip with `pip install colorama`)
+* clang (optional for personal use, recommended if you want to contribute)
 
 These should be available in your Distros package repository. 
 
