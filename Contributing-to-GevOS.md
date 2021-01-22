@@ -23,6 +23,6 @@ We might not merge your request at first, in that case we will write some feedba
 
 
 ### Requirements for Contributing
-* Use clang formatting
+* Use clang formatting (described here: [Building GevOS](https://github.com/KamalDevelopers/GevOS/wiki/Building-GevOS)) 
 * Header Guards in new header files (ifndef, define, endif)
 * All header files should be .hpp (helps GitHub to recognise that we use C++ instead of normal C)
