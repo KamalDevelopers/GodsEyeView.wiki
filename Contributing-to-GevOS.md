@@ -24,5 +24,5 @@ We might not merge your request at first, in that case we will write some feedba
 
 ### Requirements for Contributing
 * Use clang formatting (described here: [Building GevOS](https://github.com/KamalDevelopers/GevOS/wiki/Building-GevOS)) 
-* Use #ifndef/#define/#endif header guards instead of #pragma once.
+* Use #ifndef/#define/#endif header guards instead of #pragma.
 * All header files should be .hpp (helps GitHub to recognise that we use C++ instead of normal C)
