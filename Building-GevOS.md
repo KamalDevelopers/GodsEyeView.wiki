@@ -11,10 +11,10 @@ When your finished and you have a working cross compiler, you can follow the res
 
 To build and run GevOS you need to install:
 * qemu
-* python
+* ninja-build
 * mtools
 * xorriso (libisoburn)
-* clang (optional for personal use, required if you want to contribute)
+* clang-format (optional for personal use, required if you want to contribute)
 
 These should be available in your Distros package repository. 
 
@@ -32,8 +32,8 @@ cd GevOS
 
 3. build and run
 ```
-python setup.py
+ninja && ninja run
 ```
 
 ***
-GevOS should now compile correctly and automatically launch a Qemu window with GevOS.
+GevOS should now compile correctly and automatically launch in Qemu.
