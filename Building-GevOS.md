@@ -30,9 +30,9 @@ git Clone https://github.com/KamalDevelopers/GevOS.git
 cd GevOS
 ```
 
-3. build and run
+3. Build and run
 ```
-ninja && ninja run
+./build.sh
 ```
 
 ***
