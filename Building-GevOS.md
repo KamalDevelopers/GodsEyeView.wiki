@@ -1,11 +1,11 @@
 ### To build GevOS you need a cross-compiler
 
 You can use a script that does all the heavy lifting for you.
-The script and instructions how to use it is in the link below:
+The script and instructions on how to use it is in the link below:
 
 https://github.com/Edersteiner/CrossCompilerScript
 
-When your finished and you have a working cross compiler, you can follow the rest of this article.
+When you're finished and you have a working cross compiler, you can follow the rest of this article.
 
 ***
 
@@ -16,7 +16,7 @@ To build and run GevOS you need to install:
 * xorriso (libisoburn)
 * clang-format (optional for personal use, required if you want to contribute)
 
-These should be available in your Distros package repository. 
+These should be available in your Distro's package repository. 
 
 ***
 
