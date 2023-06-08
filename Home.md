@@ -4,6 +4,6 @@ This wiki is not finished at all. So don't expect much...
 
 ### Pages:
 
-[Building GevOS](https://github.com/KamalDevelopers/GevOS/wiki/Building-GevOS)
+[Building GevOS](https://github.com/KamalDevelopers/GevOS/wiki/Building)
 
-[Contributing to GevOS](https://github.com/KamalDevelopers/GevOS/wiki/Contributing-to-GevOS)
+[Contributing to GevOS](https://github.com/KamalDevelopers/GevOS/wiki/Contributing)
