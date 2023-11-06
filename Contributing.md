@@ -1,6 +1,6 @@
 ### This page will tell you how to contribute to GevOS and different things to think about when contributing.
 
-All contributions (outside of KamalDevelopers) should be done through GitHub Pull Requests.
+All contributions should be done through GitHub pull requests.
 
 
 ***
@@ -26,3 +26,7 @@ We might not merge your request at first, in that case we will write some feedba
 * Use clang formatting (described here: [Building GevOS](https://github.com/KamalDevelopers/GevOS/wiki/Building-GevOS)) 
 * Use #ifndef/#define/#endif header guards instead of #pragma.
 * All C++ header files should end in .hpp (helps GitHub recognize that we use C++ instead of C).
+* C files should have .c and .h extensions.
+* GCC assembly file extension should be .S
+* NASM assembly file extension should be .asm
+* Use spaces, not tabs.
