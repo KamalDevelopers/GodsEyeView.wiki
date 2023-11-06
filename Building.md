@@ -10,11 +10,14 @@ When you're finished and you have a working cross compiler, you can follow the r
 ***
 
 To build and run GevOS you need to install:
-* qemu
-* ninja-build
-* mtools
-* xorriso (libisoburn)
-* clang-format (optional for personal use, required if you want to contribute)
+* **qemu**
+* **python3**
+* **ninja-build**
+* **mtools**
+* **xorriso** (libisoburn)
+* **objconv** (bootloader only)
+* **nasm** (bootloader only)
+* **clang-format** (optional for personal use, required if you want to contribute)
 
 These should be available in your Distro's package repository. 
 
@@ -22,7 +25,7 @@ These should be available in your Distro's package repository.
 
 1. Clone GevOS
 ```
-git Clone https://github.com/KamalDevelopers/GevOS.git
+git clone https://github.com/KamalDevelopers/GevOS.git
 ```
 
 2. Navigate into the GevOS directory
